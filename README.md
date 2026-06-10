@@ -1,2 +1,7 @@
-# SMART-ELECTRICITY-THEFT-DETECTION
-Electricity plays a vital role in modern society and is one of the most essential resources for residential, commercial and industrial development. The growing dependence on electrical energy has significantly increased the demand for efficient power generation, transmission and distribution systems. 
+SMART-ELECTRICITY-THEFT-DETECTION
+Electricity is a fundamental requirement of modern society, essential for residential, commercial, and industrial development. With increasing dependence on electrical energy, the demand for efficient generation, transmission, and distribution systems has grown significantly. However, electricity theft remains a major global challenge, causing financial losses to utility companies, increasing costs for honest consumers, and reducing the overall stability and efficiency of power distribution networks.
+
+Electricity theft refers to the illegal consumption of power through methods such as meter tampering, direct line tapping, and bypassing energy meters. In many developing regions, weak monitoring systems and limited enforcement make detection difficult. Traditional monitoring methods rely on manual inspections and conventional meters, which are often inefficient, costly, and unable to detect real-time anomalies, allowing theft to go unnoticed for long periods.
+
+To address these issues, this project proposes a Smart Electricity Theft Detection System based on the Arduino Nano (ATmega328P) microcontroller using AVR Assembly Language. The system continuously compares supply-side and load-side current using ACS712 sensors to detect abnormal differences in real time. When a threshold is exceeded for a sustained period, it triggers alerts through LEDs, a buzzer, and an LCD display. This embedded solution aims to provide a low-cost, reliable, and real-time method for improving electricity monitoring and reducing unauthorized power usage.
+. 
